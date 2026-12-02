@@ -1,0 +1,6 @@
+{
+  "name": "New Hire Starting Salary Advisor",
+  "description": "HR compensation evaluation dashboard for Grade G6 HR Officer starting salary recommendations, pay compression checks, and policy-grounded management explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
